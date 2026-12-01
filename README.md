@@ -1,18 +1,10 @@
-
-
-
-
 <h1 align="center">
-  <img src="./assets/giphy.gif" width="280" alt="Banner"/>
+  <img src="./assets/giphy.gif" width="280" alt="Banner" />
 </h1>
 
-<h3 align= center >
-Full Stack Developer • React Native Developer • AI Engineer
+<h3 align="center">
+  Full Stack Developer • React Native Developer • AI Engineer
 </h3>
-
-
-
-
 
 ---
 
@@ -24,7 +16,7 @@ Full Stack Developer • React Native Developer • AI Engineer
 <br>
 
 <p align="left">
-<img src="https://skillicons.dev/icons?i=c,cpp,java,python,js,ts" />
+  <img src="https://skillicons.dev/icons?i=c,cpp,java,python,js,ts" />
 </p>
 
 </details>
@@ -35,7 +27,7 @@ Full Stack Developer • React Native Developer • AI Engineer
 <br>
 
 <p align="left">
-<img src="https://skillicons.dev/icons?i=react,nextjs,html,css,tailwind" />
+  <img src="https://skillicons.dev/icons?i=react,nextjs,html,css,tailwind" />
 </p>
 
 </details>
@@ -46,7 +38,7 @@ Full Stack Developer • React Native Developer • AI Engineer
 <br>
 
 <p align="left">
-<img src="https://skillicons.dev/icons?i=nodejs,express" />
+  <img src="https://skillicons.dev/icons?i=nodejs,express" />
 </p>
 
 </details>
@@ -57,7 +49,7 @@ Full Stack Developer • React Native Developer • AI Engineer
 <br>
 
 <p align="left">
-<img src="https://skillicons.dev/icons?i=mongodb,mysql,postgresql" />
+  <img src="https://skillicons.dev/icons?i=mongodb,mysql,postgresql" />
 </p>
 
 </details>
@@ -68,7 +60,7 @@ Full Stack Developer • React Native Developer • AI Engineer
 <br>
 
 <p align="left">
-<img src="https://skillicons.dev/icons?i=unity,blender" />
+  <img src="https://skillicons.dev/icons?i=unity,blender" />
 </p>
 
 </details>
@@ -79,7 +71,7 @@ Full Stack Developer • React Native Developer • AI Engineer
 <br>
 
 <p align="left">
-<img src="https://skillicons.dev/icons?i=figma" />
+  <img src="https://skillicons.dev/icons?i=figma" />
 </p>
 
 </details>
@@ -90,22 +82,14 @@ Full Stack Developer • React Native Developer • AI Engineer
 <br>
 
 <p align="left">
-<img src="https://skillicons.dev/icons?i=git,github,jenkins,vscode,postman,docker,kubernetes" />
+  <img src="https://skillicons.dev/icons?i=git,github,jenkins,vscode,postman,docker,kubernetes" />
 </p>
 
 </details>
-
 ---
 
-## About Me
+## Contribution Activity
 
-```javascript
-const yakshith = {
-    name: "Yakshith V",
-    role: "Full Stack Developer",
-    stack: ["React", "React Native", "Node.js", "Next.js"],
-    tools: ["Convex", "Clerk", "Unity", "Figma", "After Effects", "Antigravity"],
-    learning: ["Cloud", "System Design"]
-};
-
-console.log("Welcome to Yakshith's GitHub ");
+<p align="center">
+  <img src="./profile-3d-contrib/profile-night-green.svg" alt="3D Contribution Graph" width="100%" />
+</p>
